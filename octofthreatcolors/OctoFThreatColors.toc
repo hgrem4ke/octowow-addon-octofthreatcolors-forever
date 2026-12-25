@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: OctoFThreatColors
+## Notes: Clear threat colors on enemy nameplate health bars: red = you have threat, yellow = about to lose it, green = you lost it. /tc to toggle.
+## Author: Tin
+## Version: 1.0.0
+## X-License: MIT
+## SavedVariables: ThreatColorsDB
+## AllowLoadGameType: camelot
+
+OctoFThreatColors.lua
