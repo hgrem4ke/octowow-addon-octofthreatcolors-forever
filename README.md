@@ -1,29 +1,39 @@
 <!-- export-addons-octowow -->
-# octofthreatcolors — OctoWoW Forever
+# OctoFThreatColors — OctoWoW Forever
 
-Couleurs de menace plus lisibles sur les barres de nom ennemies.
+Recolours enemy nameplate health bars according to your threat, so you can see at a glance what you are holding.
 
-## Utilisation
+Target client: OctoWoW Forever (interface 16001).
 
-- Rouge : tu as l'aggro
-- Jaune : tu vas la perdre
-- Vert : tu l'as perdue
-- `/tc` : activer ou désactiver
+## How it works
+
+For every attackable unit with a visible nameplate, the addon asks the game for your threat status and paints the health bar:
+
+| Colour | Threat status | Meaning |
+|---|---|---|
+| Red | 3 | You firmly have the threat |
+| Yellow | 2 | You have it but are about to lose it |
+| Green | 1 or 0 | You do not have it |
+| Game colour | none | The enemy is not in combat with you |
+
+The colour is re-applied whenever the game repaints the bar, when threat changes, and every 0.25 s as a safety net. If the client hides the threat value, the bar is left unchanged. Enemy nameplates must be enabled.
+
+## Commands
+
+`/tc`: turn colouring on or off (after turning it off, `/reload` restores the game's colours). The choice is saved.
 
 ## Installation
 
-1. Télécharger le dépôt (**Code → Download ZIP**) et le décompresser.
-2. Copier le dossier `octofthreatcolors` dans `_forever_\Interface\AddOns`.
-3. Relancer complètement le jeu.
+1. On GitHub, use **Code → Download ZIP** and unzip it.
+2. Copy `octofthreatcolors` into `_forever_\Interface\AddOns` inside your game folder.
+3. Restart the game completely (a `/reload` is not enough for new files).
 
-Client visé : OctoWoW Forever.
+## Credits
 
-## Crédits
-
-Tin — version 1.0.0
+Tin — version 1.0.0.
 
 ## Licence
 
-MIT (déclarée dans le fichier `.toc`).
+MIT, as declared in the `.toc` file.
 
-Voir [CHANGELOG.md](CHANGELOG.md).
+See [CHANGELOG.md](CHANGELOG.md) for the history of this repository.

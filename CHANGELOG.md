@@ -1,5 +1,7 @@
 # Changelog
 
-## 2026-12-25 — import OctoWoW Forever
+## 2026-12-25 — Initial import
 
-Fichiers importés tels qu'installés, sans modification de ma part dans ce dépôt.
+- Files imported exactly as installed on OctoWoW Forever.
+- Backup files (`*.luabck*`, `*.bak`) are not part of the repository.
+- Added an English README describing how the addon works.
