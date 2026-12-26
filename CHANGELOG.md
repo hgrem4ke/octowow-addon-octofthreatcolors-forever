@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.0 — 2026-12-26
+
+Merges the 1.5.0 version with the 1.1.0 additions. Credits: Sordurar.
+
+- Right-click "Designate tank", green on enemies your group or pet is fighting, pet support, DaylightUI and EllesmereUI nameplates, RGB colour window, `/tc debug`.
+- Tanks with the TANK role or raid main tank are still recognised automatically; "other tank" stays blue.
+- Settings from 1.1.0 are converted. `/tc color`, `/tc tanks` and `/tc reset` are replaced by the colour window and `/tc list`.
+
 ## 1.1.0 — 2026-12-26
 
 - New blue colour when another tank holds the enemy (role TANK, raid main tank, or manual list).
