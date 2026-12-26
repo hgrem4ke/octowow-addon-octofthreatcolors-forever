@@ -3,6 +3,7 @@
 ## Notes: Clear threat colors on enemy nameplate health bars: red = you have threat, yellow = about to lose it, brown = another tank has it, green = you don't have it. /tc to toggle.
 ## Author: Tin
 ## Version: 1.5.0
+## X-Credits: Sordurar
 ## X-License: MIT
 ## OptionalDeps: EllesmereUINameplates, DaylightUI, DaylightUI_Nameplates
 ## SavedVariables: ThreatColorsDB

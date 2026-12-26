@@ -1,12 +1,12 @@
 # Changelog
 
-## 1.6.0 — 2026-12-26
+## 1.5.0 — 2026-12-26
 
-Merges the 1.5.0 version with the 1.1.0 additions. Credits: Sordurar.
+Version installed on OctoWoW Forever. Credits: Sordurar.
 
-- Right-click "Designate tank", green on enemies your group or pet is fighting, pet support, DaylightUI and EllesmereUI nameplates, RGB colour window, `/tc debug`.
-- Tanks with the TANK role or raid main tank are still recognised automatically; "other tank" stays blue.
-- Settings from 1.1.0 are converted. `/tc color`, `/tc tanks` and `/tc reset` are replaced by the colour window and `/tc list`.
+- Tanks are designated by hand (right-click **Designate tank** or `/tc tank`), shown in brown. The automatic detection and blue colour of 1.1.0 are not part of this version.
+- Green on enemies your group or pet is fighting, pet support, DaylightUI and EllesmereUI nameplates.
+- Colour window with `/tc menu`, `/tc list`, `/tc clear`, `/tc debug`.
 
 ## 1.1.0 — 2026-12-26
 
